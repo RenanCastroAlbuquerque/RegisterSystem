@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+            radial-gradient(circle at top left, #4f7df0, transparent 30%),
+            radial-gradient(circle at bottom right, #274690, transparent 30%),
+            linear-gradient(135deg, #173b7a, #0f2350);
+}
+
+form{
+    width: 420px;
+    background: rgba(255,255,255,0.97);
+    padding: 40px;
+    border-radius: 24px;
+
+    box-shadow:
+            0 20px 50px rgba(0,0,0,0.20);
+
+    backdrop-filter: blur(12px);
+}
+
+.input-register{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.input-register input{
+    width: 100%;
+    height: 56px;
+    border: 1px solid #d6d9df;
+    border-radius: 16px;
+
+    padding: 0 18px;
+    font-size: 15px;
+
+    background-color: #f8fafc;
+
+    transition: .25s ease;
+}
+
+.input-register input::placeholder{
+    color: #8f98a8;
+}
+
+.input-register input:focus{
+    outline: none;
+    border-color: #3563e9;
+
+    background-color: white;
+
+    box-shadow:
+            0 0 0 4px rgba(53,99,233,0.15);
+}
+
+.show-password{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 8px;
+    margin-bottom: 25px;
+
+    color: #374151;
+    font-size: 14px;
+}
+
+.show-password input{
+    width: 18px;
+    height: 18px;
+    accent-color: #3563e9;
+    cursor: pointer;
+}
+
+.button{
+    width: 100%;
+}
+
+.btn{
+    width: 100%;
+    height: 56px;
+
+    border: none;
+    border-radius: 16px;
+
+    background: linear-gradient(
+            135deg,
+            #3563e9,
+            #2144a8
+    );
+
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+
+    box-shadow:
+            0 10px 20px rgba(53,99,233,0.35);
+}
+
+.btn:active{
+    transform: scale(0.98);
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/SistemaLoginWeb/css/style.css">
+    <title>Sistema de login</title>
+</head>
+<body>
+    <form action="cadastro" method="post">
+        <div class="input-register">
+            <input type="text" class="nome" name="nome" placeholder="Digite seu nome completo" maxlength="100">
+            <input type="text" class="email" name="email" placeholder="Digite seu e-mail" maxlength="55">
+            <input type="password" class="senha" name="senha" placeholder="Digite sua senha" required >
+            <input type="password" class="confirmar-senha" name="confirmarSenha" placeholder="Confirme sua senha" minlength="8"  required>
+            <div class="show-password">
+                <input type="checkbox" id="mostrarSenha">
+                <label for="mostrarSenha">
+                    Mostrar senha
+                </label>
+            </div>
+        </div>
+
+        <div class="button">
+            <input type="submit" class="btn">
+        </div>
+    </form>
+
+    <script src="/SistemaLoginWeb/js/script.js"></script>
+</body>
+</html>
